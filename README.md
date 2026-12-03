@@ -1,6 +1,6 @@
-# Tin học 6 cùng Bông
+# Tin 6 cùng Bông
 
-App học Tin học lớp 6 (SGK Kết nối tri thức): đủ 17 bài của sách, xếp theo 6 chủ đề. Đề kiểm tra HKI bám đề cương (Bài 5, 15, 16; có nhãn 🎯 trên trang chính).
+App học Tin lớp 6 (SGK Kết nối tri thức): đủ 17 bài của sách, xếp theo 6 chủ đề. Đề kiểm tra HKI bám đề cương (Bài 5, 15, 16; có nhãn 🎯 trên trang chính).
 Web tĩnh, chạy trên iPad Safari, không cần máy chủ. Điểm, sao, sticker và lịch sử lưu ngay trên iPad, riêng cho từng hồ sơ người học.
 
 ## Chức năng
