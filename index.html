@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Tin 6 cùng Bông">
+  <meta name="theme-color" content="#fdf3f8">
+  <title>Tin học 6 cùng Bông</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="icon" href="img/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <header id="topbar">
+    <button id="btnHome" class="icon-btn" aria-label="Về trang chính">🏠</button>
+    <button id="btnLesson" class="lesson-btn hidden" aria-label="Về đầu bài học">📖 <span></span></button>
+    <div id="topTitle">Tin học 6 cùng Bông</div>
+    <div class="top-right">
+      <span id="starCount" class="star-pill">⭐ 0</span>
+      <button id="btnSound" class="icon-btn" aria-label="Bật/tắt âm thanh">🔊</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="sheet" class="sheet hidden" role="dialog" aria-modal="true"></div>
+  <div id="fx" aria-hidden="true"></div>
+  <script src="js/data.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/lessons2.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/games2.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>
